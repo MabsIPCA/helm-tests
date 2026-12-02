@@ -12,6 +12,8 @@ and classifies the results.
 | Understand values overrides | [Override test suite](override_tests_suite/README.md) |
 | Reproduce rendering failures | [Render problem fixtures](render_problems/) |
 | Discover and scan chart repositories | [Helm Fetcher](helm_fetcher/README.md) |
+| Replay charts with the current KICS fixer and collect findings | [KICS corpus replay](thesis_assets/KICS-CORPUS-REPLAY.md) |
+| Scan the frozen corpus with Kubescape, Trivy, and kube-linter | [Three-scanner corpus runner](thesis_assets/THREE-SCANNER-CORPUS.md) |
 | Inspect the shared repair implementation | [helmfix](helmfix/) |
 | Exercise the KICS-style Helm SDK pipeline | [kics-render-mock](kics-render-mock/) |
 | Classify failures and inspect repair chains | [Taxonomy analyzer](taxonomy_analyzer/README.md) |
