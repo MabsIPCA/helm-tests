@@ -1,0 +1,603 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-20T01:34:09.960264+00:00",
+  "unit": "chart-directory case; findings are KICS result occurrences, not unique vulnerabilities",
+  "selection": {
+    "scheduled_charts": 9861,
+    "source_plan_sha256": "8d9197f054bdf0d83ac9b5ab7fd81f29e2e8a000f31205985d308d70da0547be",
+    "selected_charts_sha256": "3b91ce06ccd9a63e1a4981070e5d9a98e303457f0a2e578f3ddf72b30351ada8"
+  },
+  "summary": {
+    "scheduled_chart_directories": 9861,
+    "paired_successful_scans": 9859,
+    "engines": {
+      "baseline": {
+        "successful_scans": 9860,
+        "findings_successful_scans": 254782
+      },
+      "enhanced": {
+        "successful_scans": 9859,
+        "findings_successful_scans": 1084267
+      }
+    },
+    "unit": "chart-directory scans; findings are KICS result occurrences",
+    "paired_findings": {
+      "baseline": 254641,
+      "enhanced": 1084267
+    },
+    "paired_finding_gain": 829626,
+    "excluded_from_paired_comparison": 2,
+    "recovery": {
+      "baseline": {
+        "reporting_scans": 9858,
+        "excluded_scans": 3,
+        "completed_renders": 16278,
+        "initial_successes": 7238,
+        "initial_failures": 9040,
+        "render_invocations": 34185,
+        "repeated_configuration_invocations": 17907,
+        "repeat_outcome_changes": 3,
+        "recovered": 0,
+        "unresolved": 9040,
+        "by_initial_kind": {
+          "kube_version": {
+            "initial_failures": 3398,
+            "recovered": 0,
+            "unresolved": 3398,
+            "recovery_rate_percent": 0.0
+          },
+          "malformed_yaml": {
+            "initial_failures": 425,
+            "recovered": 0,
+            "unresolved": 425,
+            "recovery_rate_percent": 0.0
+          },
+          "unclassified": {
+            "initial_failures": 1637,
+            "recovered": 0,
+            "unresolved": 1637,
+            "recovery_rate_percent": 0.0
+          },
+          "missing_dependency": {
+            "initial_failures": 951,
+            "recovered": 0,
+            "unresolved": 951,
+            "recovery_rate_percent": 0.0
+          },
+          "required_value": {
+            "initial_failures": 1414,
+            "recovered": 0,
+            "unresolved": 1414,
+            "recovery_rate_percent": 0.0
+          },
+          "nil_pointer": {
+            "initial_failures": 772,
+            "recovered": 0,
+            "unresolved": 772,
+            "recovery_rate_percent": 0.0
+          },
+          "missing_template": {
+            "initial_failures": 416,
+            "recovered": 0,
+            "unresolved": 416,
+            "recovery_rate_percent": 0.0
+          },
+          "unsupported_builtin": {
+            "initial_failures": 10,
+            "recovered": 0,
+            "unresolved": 10,
+            "recovery_rate_percent": 0.0
+          },
+          "type_mismatch": {
+            "initial_failures": 16,
+            "recovered": 0,
+            "unresolved": 16,
+            "recovery_rate_percent": 0.0
+          },
+          "template_syntax": {
+            "initial_failures": 1,
+            "recovered": 0,
+            "unresolved": 1,
+            "recovery_rate_percent": 0.0
+          }
+        },
+        "stop_reasons": {
+          "fixer_disabled": 7923,
+          "initial_success": 7238,
+          "preflight_error": 1117
+        },
+        "denominator": "initially failed distinct configurations, first observation per scan with complete reporting",
+        "incomplete_or_invalid_reports": 2,
+        "recovery_rate_percent": 0.0
+      },
+      "enhanced": {
+        "reporting_scans": 9857,
+        "excluded_scans": 4,
+        "completed_renders": 32563,
+        "initial_successes": 15012,
+        "initial_failures": 17551,
+        "render_invocations": 68315,
+        "repeated_configuration_invocations": 35752,
+        "repeat_outcome_changes": 354,
+        "recovered": 5927,
+        "unresolved": 11624,
+        "by_initial_kind": {
+          "kube_version": {
+            "initial_failures": 5838,
+            "recovered": 4926,
+            "unresolved": 912,
+            "recovery_rate_percent": 84.37821171634121
+          },
+          "malformed_yaml": {
+            "initial_failures": 2394,
+            "recovered": 0,
+            "unresolved": 2394,
+            "recovery_rate_percent": 0.0
+          },
+          "unclassified": {
+            "initial_failures": 3758,
+            "recovered": 0,
+            "unresolved": 3758,
+            "recovery_rate_percent": 0.0
+          },
+          "missing_dependency": {
+            "initial_failures": 1272,
+            "recovered": 191,
+            "unresolved": 1081,
+            "recovery_rate_percent": 15.015723270440251
+          },
+          "required_value": {
+            "initial_failures": 2340,
+            "recovered": 260,
+            "unresolved": 2080,
+            "recovery_rate_percent": 11.11111111111111
+          },
+          "nil_pointer": {
+            "initial_failures": 1356,
+            "recovered": 539,
+            "unresolved": 817,
+            "recovery_rate_percent": 39.749262536873154
+          },
+          "missing_template": {
+            "initial_failures": 405,
+            "recovered": 0,
+            "unresolved": 405,
+            "recovery_rate_percent": 0.0
+          },
+          "unsupported_builtin": {
+            "initial_failures": 12,
+            "recovered": 0,
+            "unresolved": 12,
+            "recovery_rate_percent": 0.0
+          },
+          "type_mismatch": {
+            "initial_failures": 175,
+            "recovered": 11,
+            "unresolved": 164,
+            "recovery_rate_percent": 6.285714285714286
+          },
+          "template_syntax": {
+            "initial_failures": 1,
+            "recovered": 0,
+            "unresolved": 1,
+            "recovery_rate_percent": 0.0
+          }
+        },
+        "stop_reasons": {
+          "recovered": 5927,
+          "initial_success": 15012,
+          "non_fixable_yaml": 2348,
+          "preflight_error": 1138,
+          "dependency_fetch_failed": 1077,
+          "unfixable_error_kind": 6657,
+          "non_fixable_builtin": 12,
+          "values_parse_error": 268,
+          "repeated_error": 123,
+          "chart_reload_error": 1
+        },
+        "denominator": "initially failed distinct configurations, first observation per scan with complete reporting",
+        "incomplete_or_invalid_reports": 4,
+        "recovery_rate_percent": 33.77015554669249
+      }
+    }
+  },
+  "paired_severity": {
+    "baseline": {
+      "CRITICAL": 0,
+      "HIGH": 27657,
+      "INFO": 11782,
+      "LOW": 119247,
+      "MEDIUM": 95955,
+      "TRACE": 0
+    },
+    "enhanced": {
+      "CRITICAL": 0,
+      "HIGH": 100907,
+      "INFO": 48914,
+      "LOW": 537004,
+      "MEDIUM": 397442,
+      "TRACE": 0
+    }
+  },
+  "paired_distinct_query_ids": {
+    "baseline": 153,
+    "enhanced": 160
+  },
+  "chart_changes": {
+    "baseline_positive": 6062,
+    "enhanced_positive": 7514,
+    "newly_positive": 1469,
+    "became_zero": 17,
+    "increased": 3142,
+    "decreased": 54,
+    "equal": 6663
+  },
+  "enhanced_fix_actions": {
+    "observed_fix_actions": 11580,
+    "applied_fix_actions": 10503,
+    "applied_kube_version": 5839,
+    "applied_required_value": 1307,
+    "applied_dependency_fetch": 213,
+    "applied_nil_pointer": 2977,
+    "applied_type_mismatch": 167
+  },
+  "largest_case_gains": [
+    {
+      "case_id": "009275",
+      "baseline": 24,
+      "enhanced": 14231,
+      "gain": 14207,
+      "source": "linux_retry_replacement_1"
+    },
+    {
+      "case_id": "005855",
+      "baseline": 21,
+      "enhanced": 12775,
+      "gain": 12754,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005862",
+      "baseline": 21,
+      "enhanced": 12775,
+      "gain": 12754,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005851",
+      "baseline": 24,
+      "enhanced": 12775,
+      "gain": 12751,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005852",
+      "baseline": 24,
+      "enhanced": 12775,
+      "gain": 12751,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005858",
+      "baseline": 21,
+      "enhanced": 12765,
+      "gain": 12744,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005856",
+      "baseline": 21,
+      "enhanced": 12761,
+      "gain": 12740,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005857",
+      "baseline": 21,
+      "enhanced": 12761,
+      "gain": 12740,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005861",
+      "baseline": 21,
+      "enhanced": 12756,
+      "gain": 12735,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005859",
+      "baseline": 21,
+      "enhanced": 12753,
+      "gain": 12732,
+      "source": "frozen_source"
+    }
+  ],
+  "largest_case_losses": [
+    {
+      "case_id": "009258",
+      "baseline": 3322,
+      "enhanced": 526,
+      "gain": -2796,
+      "source": "windows_corrective_542"
+    },
+    {
+      "case_id": "009367",
+      "baseline": 599,
+      "enhanced": 1,
+      "gain": -598,
+      "source": "windows_corrective_542"
+    },
+    {
+      "case_id": "009288",
+      "baseline": 228,
+      "enhanced": 21,
+      "gain": -207,
+      "source": "windows_corrective_542"
+    },
+    {
+      "case_id": "005773",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005774",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005775",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005776",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005777",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005778",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    },
+    {
+      "case_id": "005785",
+      "baseline": 66,
+      "enhanced": 26,
+      "gain": -40,
+      "source": "frozen_source"
+    }
+  ],
+  "recovery_report_exclusions": {
+    "baseline": [
+      {
+        "case_id": "000119",
+        "scan_status": "ok",
+        "report_status": "missing"
+      },
+      {
+        "case_id": "007035",
+        "scan_status": "timeout",
+        "report_status": "complete"
+      },
+      {
+        "case_id": "007052",
+        "scan_status": "ok",
+        "report_status": "missing"
+      }
+    ],
+    "enhanced": [
+      {
+        "case_id": "000119",
+        "scan_status": "ok",
+        "report_status": "missing"
+      },
+      {
+        "case_id": "007035",
+        "scan_status": "timeout",
+        "report_status": "incomplete"
+      },
+      {
+        "case_id": "007052",
+        "scan_status": "ok",
+        "report_status": "missing"
+      },
+      {
+        "case_id": "007603",
+        "scan_status": "error",
+        "report_status": "incomplete"
+      }
+    ]
+  },
+  "unpaired_cases": [
+    {
+      "case_id": "007035",
+      "source": "windows_corrective_542",
+      "baseline": "timeout",
+      "enhanced": "timeout"
+    },
+    {
+      "case_id": "007603",
+      "source": "windows_corrective_542",
+      "baseline": "ok",
+      "enhanced": "error"
+    }
+  ],
+  "host_contributions": {
+    "frozen_source": {
+      "case_ids": 5999,
+      "successful_pairs": 5999,
+      "paired_findings": {
+        "baseline": 153594,
+        "enhanced": 765407
+      }
+    },
+    "linux_rancher_200": {
+      "case_ids": 200,
+      "successful_pairs": 200,
+      "paired_findings": {
+        "baseline": 7230,
+        "enhanced": 11392
+      }
+    },
+    "linux_original_621": {
+      "case_ids": 621,
+      "successful_pairs": 621,
+      "paired_findings": {
+        "baseline": 26112,
+        "enhanced": 112239
+      }
+    },
+    "linux_extension_540": {
+      "case_ids": 540,
+      "successful_pairs": 540,
+      "paired_findings": {
+        "baseline": 19152,
+        "enhanced": 76922
+      }
+    },
+    "windows_corrective_542": {
+      "case_ids": 541,
+      "successful_pairs": 539,
+      "paired_findings": {
+        "baseline": 16760,
+        "enhanced": 48821
+      }
+    },
+    "vsphere_first_959": {
+      "case_ids": 959,
+      "successful_pairs": 959,
+      "paired_findings": {
+        "baseline": 14448,
+        "enhanced": 35685
+      }
+    },
+    "windows_vm_gap_958": {
+      "case_ids": 958,
+      "successful_pairs": 958,
+      "paired_findings": {
+        "baseline": 16866,
+        "enhanced": 18943
+      }
+    },
+    "vsphere_second_new_42": {
+      "case_ids": 42,
+      "successful_pairs": 42,
+      "paired_findings": {
+        "baseline": 455,
+        "enhanced": 627
+      }
+    },
+    "linux_retry_replacement_1": {
+      "case_ids": 1,
+      "successful_pairs": 1,
+      "paired_findings": {
+        "baseline": 24,
+        "enhanced": 14231
+      }
+    }
+  },
+  "case_source_counts": {
+    "frozen_source": 5999,
+    "linux_rancher_200": 200,
+    "vsphere_first_959": 959,
+    "vsphere_second_new_42": 42,
+    "linux_original_621": 621,
+    "linux_extension_540": 540,
+    "windows_corrective_542": 541,
+    "linux_retry_replacement_1": 1,
+    "windows_vm_gap_958": 958
+  },
+  "duplicate_policy": {
+    "second_vm_release_repeated_first_vm_case_ids": 768,
+    "second_vm_release_new_case_ids": 42,
+    "first_vm_release_preferred_for_repeated_ids": true,
+    "source_case_005702_replaced_by_linux_rancher": true,
+    "windows_case_009275_replaced_by_successful_linux_retry": true,
+    "failed_linux_retries_007603_007035_do_not_replace_original_rows": true
+  },
+  "evidence": {
+    "frozen_source": {
+      "path": "D:\\kics-replay-results\\kics-top200-full-20261111-restart-10workers",
+      "records": 6000,
+      "manifest_sha256": "ba15ce31a7208dce225f31dce922aa4744e400e1b1c700aad9f2b3b5513ca5f8",
+      "executions_sha256": "ef1e16f5d383874f76ff9645348b7e2e36f84c5638017209e521955077c785a6",
+      "selected_charts_sha256": "3b91ce06ccd9a63e1a4981070e5d9a98e303457f0a2e578f3ddf72b30351ada8"
+    },
+    "vsphere_first_959": {
+      "archive": "C:\\Users\\miabs\\GolandProjects\\thesis\\output\\vsphere-fork-inspection\\vsphere-results-20261117.tar.gz",
+      "archive_sha256": "d2388f5657549d421c455d2d17015021ffe6c266668d5b759794f21edfee1968",
+      "manifest_sha256": "f81745427f1db6d536cc56653f24db8c5d53de08fd232024dbf3302ebf715e56",
+      "journal_sha256": "edcb96b2edddada6502ed314749f0371cbdb0ccbed19ec1e44930da27f22e465",
+      "rows": 959,
+      "plan_sha256": "8deab99e9cc62f3e738a227735826695bf07a2c6ecb629f2d0a3c5105f487233"
+    },
+    "vsphere_second_810": {
+      "archive": "C:\\Users\\miabs\\GolandProjects\\thesis\\output\\vsphere-fork-inspection\\vsphere-results-20261118-25pct\\vsphere-results-20261117.tar.gz",
+      "archive_sha256": "903cc10afe64ee67739d47e4afd9434292249183f855804688b4fde1ef34c6c6",
+      "manifest_sha256": "4b244bcdede0f8b1f5e8773bcfc06297afde6ce9e14237fbdc5d1e88584158f3",
+      "journal_sha256": "6cf7b0c9666499252ccbdcefaf790c68be51d97e41899f95f4aa66df28510274",
+      "rows": 810,
+      "plan_sha256": "aa170b19e2ad05c80759182698c39576e479b48437a28cffc0d25cd8170fec10"
+    },
+    "linux_original_621": {
+      "directory": "Z:\\Tese\\Run\\kics-linux-split\\local-results\\vm-run-overlay",
+      "manifest_sha256": "fca2e0c11610099e385041d1e715195b85dadfa325b7da3de07478646ad1fe9b",
+      "journal_sha256": "a9dac29e72a831b5960dc86bb52cbe4e677dcd90b13841e161bf23267b76f167",
+      "rows": 621,
+      "plan_sha256": "8d9197f054bdf0d83ac9b5ab7fd81f29e2e8a000f31205985d308d70da0547be"
+    },
+    "linux_extension_540": {
+      "directory": "Z:\\Tese\\Run\\kics-linux-half-windows\\results\\linux-run",
+      "manifest_sha256": "8959bcff66d5498a8c9180b525c0df1a55bf76a46149173ca0fb71841ec4815b",
+      "journal_sha256": "a5e75643718861549011a559500808230c6f1b4415fc9eca2d40ca1b9323e463",
+      "rows": 540,
+      "delegation_sha256": "a6764d3ebcd9c07ee15c6781a1a7eafdaf1a3e1a9f1d159739e4510b802d87f0"
+    },
+    "linux_rancher_200": {
+      "directory": "Z:\\Tese\\Run\\kics-linux-rancher-200\\results\\linux-run",
+      "manifest_sha256": "e09b1942b0ba23193f8c8743849229877eca8295051196b049bf6e262ac0d958",
+      "journal_sha256": "8025b0a5e708afc416c418e27bcd1e038c497fb789739e87bc26c32de576e6e5",
+      "rows": 200,
+      "delegation_sha256": "88efeabb388dd25eab1b35aefe22fa836e1e804bac00aef5650f9a2a83dfdf36"
+    },
+    "windows_corrective_542": {
+      "directory": "D:\\kics-windows-valid-rerun-20261118",
+      "manifest_sha256": "6986dd180a6616548e9b7013b33122d795d84b14cee665b1ce4f715b15e32ee1",
+      "journal_sha256": "8962d8a836b95220c320fd499f20c34d99d75047bd3366f65a37434968024418",
+      "rows": 542,
+      "delegate_plan_sha256": "fcdd45eab309a800007fcf59f1c50cb589fc7ed99bde76cb0c735b51984cd893"
+    },
+    "windows_vm_gap_958": {
+      "directory": "D:\\kics-windows-vm-gap-958-20261119",
+      "manifest_sha256": "95653ed397807dce0f5645f76cc71f2c9645e2c59b7175fb78cfa10c0297c821",
+      "journal_sha256": "86161205d5933690478aa9b349ff56c13099564a8b696a4879f6aa210c7ad117",
+      "rows": 958,
+      "delegate_plan_sha256": "84b9c0a62e8bba91949733ea1cd0440e6662035442ad348f184c2bbaa7556cf3"
+    },
+    "linux_retry_3": {
+      "directory": "Z:\\Tese\\Run\\kics-linux-retry-3\\results\\linux-run",
+      "manifest_sha256": "cd464a3f88759c979b9aa34f5cfb408eb290f4d26cf149242b16d45f80f22074",
+      "journal_sha256": "977b1fcd69e920eac2be37e61d93c97a5d308c24449755c70f59537801b3a2fe",
+      "rows": 3,
+      "plan_sha256": "1d303792e45d83d74cb71c30439048c588bb3c3c5255b39c7694d2661384413f"
+    }
+  }
+}

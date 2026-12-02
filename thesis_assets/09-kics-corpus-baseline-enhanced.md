@@ -1,7 +1,9 @@
 # §4.4.1(?) / A7 — Baseline vs Enhanced KICS at corpus scale (top-200 repos)
 
-**Status: measured 2026-07-24, native-Windows builds (no WSL, no Docker), not yet applied to any
-thesis `.tex` file.** Scales `04-helmgoat-misconfig.md`'s single-chart baseline-vs-enhanced KICS
+**Historical July 2026 native-Windows measurement.** The thesis's current corpus findings use the [pinned November 2026 replay](10-kics-pinned-corpus-replay.md). The values below are retained to reproduce the earlier experiment.
+
+**Status: measured 2026-07-24, native-Windows builds (no WSL, no Docker), superseded in the current
+thesis `.tex` corpus table.** Scales `04-helmgoat-misconfig.md`'s single-chart baseline-vs-enhanced KICS
 result (HELM GOAT: 6 → 322) up to a real corpus: every chart discovered inside the **top-100 GitHub
 + top-100 ArtifactHub** repositories. Section number is a guess by proximity to `04` (§4.4.1) — this
 is the corpus-scale companion to that single-chart measurement; **verify the real label/number
